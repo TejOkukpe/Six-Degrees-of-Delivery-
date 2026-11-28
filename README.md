@@ -3,9 +3,8 @@ Business Analytics & AI Final Project — UTSA Fall 2026
 
 
 ## Title & Summary
-> [TBD - Title + one-sentence summary]
-> Working title (NEED AGREEMENT) - What Factors Best Predict Negative Reviews
-> (NEED AGREEMENT) - Working summary: analysis of Olist orders to ID which shipping and order factors best predict negative customer reviews (1-2 stars). We used logistic regression to ID strongest predictors in order to flag at-risk orders for support before a negative review is posted.
+> (NEED AGREEMENT) - What Factors Best Predict Negative Reviews?
+> (NEED AGREEMENT) - This project analyzes Olist order and shipping data using logistic regression to identify the strongest predictors of negative reviews (1–2 stars) so at-risk orders can be flagged for proactive customer support.
   
 ## Install
 > [TBD - How to install dependencies - requirements.txt]
