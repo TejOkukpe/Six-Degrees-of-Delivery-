@@ -21,6 +21,8 @@ Reviewed direction for the analysis: logistic regression model, CTE's in SQL to 
 | Communications lead | Zach Hastedt |
 | AI integration lead | Tejiri "Tage" Okukpe |
 | Flex lead | Joshua Ortiz |
+
+
 **How we work:**
 
 - Meetings on Zoom: Tue 11/10, Tue 11/17, Fri 11/20 at 7:00 PM CST. 
@@ -44,6 +46,8 @@ Please update the Status column as you finish your items.
 | 3 | Push any comments or changes via WhatsApp prior to draft review and submission | Glenda, Josh | Sat 11/21 | Done |
 | 4 | Draft review for Stage 1 | Everyone | Sun 11/22At 1400 | Done |
 | 5 | Submit Stage 1 on behalf of team after final comments or changes resolved | Glenda | Sun 11/22 | Done |
+
+
 ## **Upcoming dates (all CST)**
 
 
@@ -57,6 +61,8 @@ Please update the Status column as you finish your items.
 | Sat 11/28 | Josh and Glenda meet to review submission |
 | Sun 11/29 | Meeting 7: draft review prior to submittal |
 | Sum 11/29 | Glenda or Josh to submit Final Project Stage 2 on behalf of team |
+
+
 **Next meeting:** Sat 11/22 at 1400. Will be short to review any remaining comments or changes
 
 
