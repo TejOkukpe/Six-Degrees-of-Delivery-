@@ -9,10 +9,15 @@ Business Analytics & AI Final Project — UTSA Fall 2026
 ## Install
 > [TBD - How to install dependencies - requirements.txt]
 Clone the repository and open in VS code.
->data/ — raw inputs (gitignored if >50MB)
-src/ or notebooks/ — all analysis code
-outputs/ — generated results and charts
-> 
+
+Create a virtual environment:
+```bash
+python -m venv .venv
+```
+Activate the virtual environment in Windows PowerShell:
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
 Install the required Python libraries in the terminal using:
 ```bash
 pip install -r requirements.txt
