@@ -5,8 +5,8 @@ Business Analytics & AI Final Project — UTSA Fall 2026
 
 
 ## Title & Summary
-> What Factors Best Predict Negative Reviews?
-> This project analyzes Olist order and shipping data using logistic regression to identify the strongest predictors of negative reviews (1–2 stars) so at-risk orders can be flagged for proactive customer support.
+What Factors Best Predict Negative Reviews?
+This project analyzes Olist order and shipping data using logistic regression to identify the strongest predictors of negative reviews (1–2 stars) so at-risk orders can be flagged for proactive customer support.
   
 ## Install
 Clone the repository and open in VS code.
