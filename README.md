@@ -8,16 +8,19 @@ Business Analytics & AI Final Project — UTSA Fall 2026
   
 ## Install
 > [TBD - How to install dependencies - requirements.txt]
-This repository contains the notebooks and outputs folder for this project.
-
 Clone the repository and open in VS code.
+>data/ — raw inputs (gitignored if >50MB)
+src/ or notebooks/ — all analysis code
+outputs/ — generated results and charts
+> 
 Install the required Python libraries in the terminal using:
 ```bash
 pip install -r requirements.txt
 ```
 ## Data Load
 > [TBD - How to load the data SQL pulls (.sql file names, how to run them, row counts]
-
+SQL queries used to extract data are located in notebooks/
+>  
 Olist_data.csv
 Raw input data is stored in the data/folder.
 
