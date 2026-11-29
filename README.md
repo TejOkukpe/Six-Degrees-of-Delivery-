@@ -26,10 +26,8 @@ pip install -r requirements.txt
 ```
 ## Data Load
 > [TBD - How to load the data SQL pulls (.sql file names, how to run them, row counts]
-SQL queries used to extract data are located in notebooks/
->  
-Olist_data.csv?? ***not sure of the name..
-Raw input data is stored in the data/folder.
+
+SQL queries used to extract data are located in notebooks/sql/olist_analysis_data.sql 
 
 ## Run the Analysis
 > [TBD - How to run the analysis end-to-end]
