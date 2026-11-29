@@ -41,6 +41,7 @@ pip freeze > requirements.txt
 ```
 ## Where the Results Live
 > [TBD - How to find each result in the write-up]
+
 data/ — raw inputs (gitignored if >50MB)
 src/ or notebooks/ — all analysis code
 outputs/ — generated results and charts
