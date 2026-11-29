@@ -19,8 +19,9 @@ Nov 11, 2026
 | Communications lead | Zach Hastedt |
 | AI integration lead | Tajiri "Tay" Okukpe |
 | Flex lead | Joshua Ortiz |
-**How we work:**
 
+
+**How we work:**
 - Meetings on Zoom: Tue 11/10, Tue 11/17, Fri 11/20 at 7:00 PM CST.  ***NOTE:*** You must be signed in with your UTSA Zoom account to join.
 
 - WhatsApp for quick messages between meetings.
@@ -49,6 +50,8 @@ Please update the Status column as you finish your items.
 | 12 | Confirm who leads while Glenda is traveling (see below). Joshua has agreed to help out. | Glenda | Fri 11/13 | Done |
 | 13 | Progress update by email (reply-all) | Everyone | Sun 11/15 | Done |
 | 14 | Your part is in the shared folder | Everyone | Wed 11/18 | Done |
+
+
 ## Glenda traveling Sun 11/15 – Fri 11/20
 I'll be in Germany from 2PM Sun 11/15 through Fri 11/20 6PM. Germany is 7 hours ahead of us, so our Tue 11/17 meeting falls at 2:00 AM my time. Dr. B. is aware of this. While I'm away:
 
@@ -69,4 +72,6 @@ I'll be in Germany from 2PM Sun 11/15 through Fri 11/20 6PM. Germany is 7 hours 
 | Fri 11/20, 7:00 PM | Meeting 3: draft review and sign-off [https://utsa.zoom.us/j/92404019157](https://nam11.safelinks.protection.outlook.com/?url=https%3A%2F%2Futsa.zoom.us%2Fj%2F92404019157&data=05%7C02%7CGlenda.DavisJohnson%40my.utsa.edu%7C733de3e70c63402f859108df3f93a834%7C3a228dfbc64744cb88357b20617fc906%7C0%7C0%7C639299575555312922%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=LE4im6inEkQBJyNDzGIZEqHAyLCokZ%2BK4s8nApxecHU%3D&reserved=0) |
 | Sat 11/21 | Final edits; team submits Stage 1 |
 | Sun 11/22, 11:59 PM | Official due date (buffer day) |
+
+
 **Next meeting:** Tue 11/17 at 7:00 PM. Come with your part mostly drafted.
