@@ -9,13 +9,35 @@ Business Analytics & AI Final Project — UTSA Fall 2026
 ## Install
 > [TBD - How to install dependencies - requirements.txt]
 This repository contains the notebooks and outputs folder for this project.
-Install dependencies with python -m pip install -r requirements.txt if working locally.
 
+Clone the repository and open in VS code.
+Install the required Python libraries in the terminal using:
+```bash
+pip install -r requirements.txt
+```
 ## Data Load
 > [TBD - How to load the data SQL pulls (.sql file names, how to run them, row counts]
-  
+
+Olist_data.csv
+Raw input data is stored in the data/folder.
+
 ## Run the Analysis
 > [TBD - How to run the analysis end-to-end]
-  
+  Open the Jupyter notebook in notebooks/
+  Select the appropriate Python kernal
+  Run all cells in order
+  Review generated results in outputs/
+>
+A random seed of 42 is used in the analysis to make random results identical everytime.
+```python
+import numpy as np
+np.random.seed(42)
+```
+ The parameter random_state= 42 is used
+
+ Python dependencies were generated using:
+```bash
+pip freeze > requirements.txt
+```
 ## Where the Results Live
 > [TBD - How to find each result in the write-up]
