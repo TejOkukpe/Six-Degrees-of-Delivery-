@@ -8,7 +8,7 @@ Business Analytics & AI Final Project — UTSA Fall 2026
   
 ## Install
 > [TBD - How to install dependencies - requirements.txt]
-This repository contains the notebooks and output folder for this project.
+This repository contains the notebooks and outputs folder for this project.
 Install dependencies with python -m pip install -r requirements.txt if working locally.
 
 ## Data Load
