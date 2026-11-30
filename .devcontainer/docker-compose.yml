@@ -8,7 +8,6 @@ services:
     volumes:
       - ..:/workspace:cached
     command: sleep infinity
-<<<<<<< HEAD
     # Share the db container's network so PostgreSQL is reachable at localhost:5432
     network_mode: service:db
     depends_on:
@@ -21,9 +20,6 @@ services:
       PGUSER: postgres
       PGPASSWORD: password
       PGDATABASE: olist_db
-=======
-    network_mode: service:db
->>>>>>> 6420eaa7eb7a4b96b7d4918a1d91914ac3be076b
 
   db:
     image: postgres:16
@@ -34,7 +30,6 @@ services:
       POSTGRES_DB: olist_db
     volumes:
       - postgres-data:/var/lib/postgresql/data
-<<<<<<< HEAD
       # The dump is restored by restore.sh the first time the database volume is created.
       # (Postgres only auto-runs .sh/.sql files in initdb.d, not .dump files.)
       - ../data/olist_postgres.dump:/tmp/olist.dump:ro
@@ -46,10 +41,6 @@ services:
       timeout: 5s
       retries: 60
       start_period: 30s
-=======
-      # Automatically restores olist.dump when the database initializes
-      - ../data/olist.dump:/docker-entrypoint-initdb.d/01-restore.dump
->>>>>>> 6420eaa7eb7a4b96b7d4918a1d91914ac3be076b
 
 volumes:
   postgres-data:
