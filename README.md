@@ -46,7 +46,12 @@ Install the required Python libraries in the terminal using:
 pip install -r requirements.txt
 ```
 ## Data Load
-SQL queries used to extract data are located in notebooks/sql/olist_analysis_data.sql 
+
+For the local run, open [`notebooks/logistic_regression.ipynb`](notebooks/logistic_regression.ipynb) in VS Code, select the Python 3.12 `.venv` kernel, and choose **Restart & Run All**. The notebook connects to PostgreSQL at `localhost:5432` and defaults to the course database `BAN5003` and your local PostgreSQL username. PostgreSQL must be running and the database must contain the `olist` schema.
+
+If you used the `olist_db` name in Option 2, set `PGDATABASE=olist_db` in the environment that launches VS Code. If your PostgreSQL login differs from your local username, also set `PGUSER` to your own database username. Keep any password in your local PostgreSQL settings.
+
+The notebook runs [`sql/olist_analysis_data.sql`](sql/olist_analysis_data.sql) directly against PostgreSQL. The verified local run returned **95,824 orders**, **0 duplicate orders**, and **12,272 negative reviews (12.81%)**.
 
 ## Run the Analysis
   Open the Jupyter notebook in notebooks/
