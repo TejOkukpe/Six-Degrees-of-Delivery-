@@ -23,6 +23,21 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
+### GitHub Codespaces and Dev Container
+
+The repository includes a [Dev Container configuration](.devcontainer/devcontainer.json) with **Python 3.12** and **PostgreSQL 16**. Its [Docker Compose configuration](.devcontainer/docker-compose.yml) uses the database name `olist_db`.
+
+1. On GitHub, choose **Code → Codespaces → Create codespace on main**.
+2. In the Codespace terminal, follow the macOS or Linux install commands above. Confirm that the database is populated before running the notebook:
+
+   ```bash
+   psql -h localhost -U postgres -d olist_db -c "SELECT COUNT(*) FROM olist.orders"
+   ```
+
+3. Configure the notebook kernel with `PGHOST=localhost`, `PGPORT=5432`, `PGDATABASE=olist_db`, and `PGUSER=postgres`, then follow **Run the Analysis** below. Supply any database password in the local environment.
+
+**Restore check.** The current Compose configuration references `data/olist.dump`, while the repository contains `data/olist_postgres.dump`. Verify the database is populated before relying on Codespaces. The local course PostgreSQL setup below is the one used for the verified run.
+
 ## Data Load
 
 Use a running PostgreSQL database with the course Olist schema. If you already query `olist.orders` in DBeaver, use that same database. Otherwise, set up the course dataset in PostgreSQL first. The repository includes a file at [`data/olist_postgres.dump`](data/olist_postgres.dump). If `pg_restore --list data/olist_postgres.dump` recognizes it as a PostgreSQL archive, you can restore it into an empty local database with `pg_restore --no-owner --dbname=BAN5003 data/olist_postgres.dump` using your PostgreSQL account.
