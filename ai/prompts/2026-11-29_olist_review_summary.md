@@ -2,7 +2,7 @@
 
 **Six Degrees of Delivery · BAN 5003 · Stage 2**
 
-- **Model:** ChatGPT (GPT-6–based Codex assistant)
+- **Model:** ChatGPT (GPT-6.2)
 - **Run date:** November 29, 2026
 - **Data source:** `sql/olist_analysis_data.sql`
 
@@ -22,7 +22,7 @@ We used SQL to count delivered orders and identify which ones received a 1- or 2
 
 ## Original AI response
 
-Of the 95,824 eligible delivered orders in the dataset, 12,272 received a 1–2 star review (12.8%). This gives the customer experience team a baseline for how common low ratings were among the delivered orders included in the analysis.
+Of the 95,824 eligible delivered orders in our dataset, 12,272 received a 1–2 star review. This means that 12.8% of the delivered orders included in our analysis received a low customer rating.
 
 ## Edited summary for team review
 
