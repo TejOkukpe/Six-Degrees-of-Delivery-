@@ -2,12 +2,8 @@
   "name": "Olist PostgreSQL Environment",
   "dockerComposeFile": "docker-compose.yml",
   "service": "app",
-  "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}",
-  "features": {
-    "ghcr.io/devcontainers/features/postgresql:1": {
-      "version": "16"
-    }
-  },
+  "workspaceFolder": "/workspace",
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y postgresql-client && pip install ipykernel numpy pandas statsmodels sqlalchemy psycopg2-binary scikit-learn",
   "customizations": {
     "vscode": {
       "extensions": [
