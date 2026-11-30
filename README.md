@@ -8,6 +8,27 @@ Business Analytics & AI Final Project — UTSA Fall 2026
 What Factors Best Predict Negative Reviews?
 
 This project analyzes Olist order and shipping data using logistic regression to identify the strongest predictors of negative reviews (1–2 stars) so at-risk orders can be flagged for proactive customer support.
+
+
+### Option 1: One-Click in Browser (GitHub Codespaces)
+1. Click the green **<> Code** button -> **Codespaces** -> **Create codespace on main**.
+2. Wait ~1 minute for the environment to build. PostgreSQL will start automatically with `olist_db` pre-loaded.
+3. Open any `.sql` file and run queries using the built-in PostgreSQL extension, or run in the terminal:
+   ```bash
+   psql -h localhost -U postgres -d olist_db -f your_query.sql
+   ```
+
+### Option 2: Run Locally
+1. Ensure PostgreSQL is installed on your machine.
+2. Create the database and restore the dump from `data/olist.dump`:
+   ```bash
+   createdb -U postgres olist_db
+   pg_restore -U postgres -d olist_db --no-owner data/olist.dump
+   ```
+3. Run your SQL scripts:
+   ```bash
+   psql -U postgres -d olist_db -f your_query.sql
+   ```
   
 ## Install
 Clone the repository and open in VS code.
