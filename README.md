@@ -12,6 +12,7 @@ This project analyzes Olist order and shipping data using logistic regression to
 
 ### Option 1: One-Click in Browser (GitHub Codespaces)
 1. Click the green **<> Code** button -> **Codespaces** -> **Create codespace on main**.
+<<<<<<< HEAD
 2. Wait a few minutes for the first build. PostgreSQL starts automatically and `olist_db` is restored from `data/olist_postgres.dump`; the Python packages in `requirements.txt` are installed for you.
 3. Open `notebooks/logistic_regression.ipynb`, pick the Python 3.12 kernel, and **Run All**. The connection settings (`PGHOST`, `PGUSER`, `PGPASSWORD`, `PGDATABASE=olist_db`) are already set in the container, so no edits are needed.
 4. To run SQL directly, use the PostgreSQL extension or the terminal:
@@ -32,6 +33,20 @@ This project analyzes Olist order and shipping data using logistic regression to
    ```bash
    createdb -U postgres olist_db
    pg_restore -U postgres -d olist_db --no-owner data/olist_postgres.dump
+=======
+2. Wait ~1 minute for the environment to build. PostgreSQL will start automatically with `olist_db` pre-loaded.
+3. Open any `.sql` file and run queries using the built-in PostgreSQL extension, or run in the terminal:
+   ```bash
+   psql -h localhost -U postgres -d olist_db -f your_query.sql
+   ```
+
+### Option 2: Run Locally
+1. Ensure PostgreSQL is installed on your machine.
+2. Create the database and restore the dump from `data/olist.dump`:
+   ```bash
+   createdb -U postgres olist_db
+   pg_restore -U postgres -d olist_db --no-owner data/olist.dump
+>>>>>>> 6420eaa7eb7a4b96b7d4918a1d91914ac3be076b
    ```
 3. Run your SQL scripts:
    ```bash
@@ -57,7 +72,11 @@ pip install -r requirements.txt
 
 For the local run, open [`notebooks/logistic_regression.ipynb`](notebooks/logistic_regression.ipynb) in VS Code, select the Python 3.12 `.venv` kernel, and choose **Restart & Run All**. The notebook connects to PostgreSQL at `localhost:5432` and defaults to the course database `BAN5003` and your local PostgreSQL username. PostgreSQL must be running and the database must contain the `olist` schema.
 
+<<<<<<< HEAD
 If you used the `olist_db` name in Option 3, set `PGDATABASE=olist_db` in the environment that launches VS Code. If your PostgreSQL login differs from your local username, also set `PGUSER` to your own database username. Keep any password in your local PostgreSQL settings.
+=======
+If you used the `olist_db` name in Option 2, set `PGDATABASE=olist_db` in the environment that launches VS Code. If your PostgreSQL login differs from your local username, also set `PGUSER` to your own database username. Keep any password in your local PostgreSQL settings.
+>>>>>>> 6420eaa7eb7a4b96b7d4918a1d91914ac3be076b
 
 The notebook runs [`sql/olist_analysis_data.sql`](sql/olist_analysis_data.sql) directly against PostgreSQL. The verified local run returned **95,824 orders**, **0 duplicate orders**, and **12,272 negative reviews (12.81%)**.
 

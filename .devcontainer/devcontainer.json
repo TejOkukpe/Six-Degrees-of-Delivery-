@@ -3,6 +3,7 @@
   "dockerComposeFile": "docker-compose.yml",
   "service": "app",
   "workspaceFolder": "/workspace",
+<<<<<<< HEAD
   "shutdownAction": "stopCompose",
   "postCreateCommand": "sudo apt-get update && sudo apt-get install -y postgresql-client && pip install --user -r requirements.txt",
   "customizations": {
@@ -13,6 +14,12 @@
       "extensions": [
         "ms-python.python",
         "ms-toolsai.jupyter",
+=======
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y postgresql-client && pip install ipykernel numpy pandas statsmodels sqlalchemy psycopg2-binary scikit-learn",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+>>>>>>> 6420eaa7eb7a4b96b7d4918a1d91914ac3be076b
         "cweijan.vscode-postgresql-client2"
       ]
     }
