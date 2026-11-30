@@ -1,0 +1,42 @@
+services:
+  app:
+    image: mcr.microsoft.com/devcontainers/python:3.12
+    volumes:
+      - ..:/workspace:cached
+    command: sleep infinity
+    # Share the db container's network so PostgreSQL is reachable at localhost:5432
+    network_mode: service:db
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      # Read by psql, pg_restore and the notebook (psycopg2 picks up PGPASSWORD automatically)
+      PGHOST: localhost
+      PGPORT: "5432"
+      PGUSER: postgres
+      PGPASSWORD: password
+      PGDATABASE: olist_db
+
+  db:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: olist_db
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+      # The dump is restored by restore.sh the first time the database volume is created.
+      # (Postgres only auto-runs .sh/.sql files in initdb.d, not .dump files.)
+      - ../data/olist_postgres.dump:/tmp/olist.dump:ro
+      - ./restore.sh:/docker-entrypoint-initdb.d/01-restore.sh:ro
+    healthcheck:
+      # Healthy only once the restore has finished and the olist tables exist
+      test: ["CMD-SHELL", "psql -U postgres -d olist_db -tAc \"SELECT 1 FROM olist.orders LIMIT 1\" | grep -q 1"]
+      interval: 5s
+      timeout: 5s
+      retries: 60
+      start_period: 30s
+
+volumes:
+  postgres-data:
