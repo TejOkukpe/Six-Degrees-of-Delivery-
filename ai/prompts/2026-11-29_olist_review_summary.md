@@ -32,9 +32,3 @@ Of the 95,824 delivered orders we analyzed, 12,272 received a 1- or 2-star revie
 
 The revision gives the percentage its own sentence and explains how the team could use it. The counts and percentage match the verified results. The summary describes how common low ratings were in the dataset.
 
-## Four questions about our AI use
-
-- **Input:** The order count, negative-review count, and percentage from our analysis.
-- **Output:** A short summary for Olist’s customer experience team.
-- **Precision:** The figures in the summary must match the figures supplied in the prompt.
-- **Review:** Our team checks the wording and compares the figures with the verified results before submitting.
