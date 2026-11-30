@@ -1,0 +1,23 @@
+version: '3.8'
+services:
+  app:
+    image: ://microsoft.com
+    volumes:
+      - ..:/workspace:cached
+    command: sleep infinity
+    network_mode: service:db
+
+  db:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: olist_db
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+      # Automatically restores olist.dump when the database initializes
+      - ../data/olist.dump:/docker-entrypoint-initdb.d/01-restore.dump
+
+volumes:
+  postgres-data:
