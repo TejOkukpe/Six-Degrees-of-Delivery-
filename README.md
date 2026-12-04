@@ -1,13 +1,32 @@
 # Six-Degrees-of-Delivery-BAN 5003
 Business Analytics & AI Final Project — UTSA Fall 2026
 
+## What Factors Best Predict Negative Reviews?
 
-## Title & Summary
-> (NEED AGREEMENT) - What Factors Best Predict Negative Reviews?
-> (NEED AGREEMENT) - This project analyzes Olist order and shipping data using logistic regression to identify the strongest predictors of negative reviews (1–2 stars) so at-risk orders can be flagged for proactive customer support.
+This project analyzes Olist order and shipping data using logistic regression to identify the strongest predictors of negative reviews (1–2 stars) so at-risk orders can be flagged for proactive customer support.
+
+
+### Option 1: One-Click in Browser (GitHub Codespaces)
+1. Click the green **<> Code** button -> **Codespaces** -> **Create codespace on main**.
+2. Wait ~1 minute for the environment to build. PostgreSQL will start automatically with `olist_db` pre-loaded.
+3. Open any `.sql` file and run queries using the built-in PostgreSQL extension, or run in the terminal:
+   ```bash
+   psql -h localhost -U postgres -d olist_db -f your_query.sql
+   ```
+
+### Option 2: Run Locally
+1. Ensure PostgreSQL is installed on your machine.
+2. Create the database and restore the dump from `data/olist_postgres.dump`:
+   ```bash
+   createdb -U postgres olist_db
+   pg_restore -U postgres -d olist_db --no-owner --exit-on-error data/olist_postgres.dump
+   ```
+3. Verify the restore. The query should return `99441`:
+   ```bash
+   psql -U postgres -d olist_db -c 'SELECT COUNT(*) FROM olist.orders;'
+   ```
   
 ## Install
-> [TBD - How to install dependencies - requirements.txt]
 Clone the repository and open in VS code.
 
 Create a virtual environment:
@@ -23,14 +42,14 @@ Install the required Python libraries in the terminal using:
 pip install -r requirements.txt
 ```
 ## Data Load
-> [TBD - How to load the data SQL pulls (.sql file names, how to run them, row counts]
-SQL queries used to extract data are located in notebooks/
->  
-Olist_data.csv?? ***not sure of the name..
-Raw input data is stored in the data/folder.
+
+For the local run, open [`notebooks/logistic_regression.ipynb`](notebooks/logistic_regression.ipynb) in VS Code, select the Python 3.12 `.venv` kernel, and choose **Restart & Run All**. The notebook connects to PostgreSQL at `localhost:5432` and defaults to the course database `BAN5003` and your local PostgreSQL username. PostgreSQL must be running and the database must contain the `olist` schema.
+
+If you used `olist_db` in Codespaces or Option 2, set `PGDATABASE=olist_db` in the environment that launches VS Code. If your PostgreSQL login differs from your local username, also set `PGUSER` to your own database username. Keep any password in your local PostgreSQL settings.
+
+The notebook runs [`sql/olist_analysis_data.sql`](sql/olist_analysis_data.sql) directly against PostgreSQL. The verified local run returned **95,824 orders**, **0 duplicate orders**, and **12,272 negative reviews (12.81%)**.
 
 ## Run the Analysis
-> [TBD - How to run the analysis end-to-end]
   Open the Jupyter notebook in notebooks/
   Select the appropriate Python kernal
   Run all cells in order
@@ -48,8 +67,6 @@ np.random.seed(42)
 pip freeze > requirements.txt
 ```
 ## Where the Results Live
-> [TBD - How to find each result in the write-up]
-
   data/ — raw inputs (gitignored if >50MB)
   src/ or notebooks/ — all analysis code
   outputs/ — generated results and charts

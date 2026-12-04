@@ -1,0 +1,20 @@
+{
+  "name": "Olist PostgreSQL Environment",
+  "dockerComposeFile": "docker-compose.yml",
+  "service": "app",
+  "workspaceFolder": "/workspace",
+  "shutdownAction": "stopCompose",
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y postgresql-client && pip install --user -r requirements.txt",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "python.defaultInterpreterPath": "/usr/local/bin/python"
+      },
+      "extensions": [
+        "ms-python.python",
+        "ms-toolsai.jupyter",
+        "cweijan.vscode-postgresql-client2"
+      ]
+    }
+  }
+}
