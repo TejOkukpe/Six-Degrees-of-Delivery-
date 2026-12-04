@@ -71,7 +71,27 @@ What would change our direction
 Reconsider the approach if the contacted group's negative-review rate is not lower than the usual-support group's, if the model performs less accurately on newer orders it has not seen, or if seller or product data explains the gap and lateness is standing in for another cause.
 
 ## Edited version
-[your final wording]
+Customer support should contact customers on late Olist orders before they review: late orders have 17 times the odds of a 1–2 star review 
+
+Decision 
+
+Olist's VP of Customer Experience needs to decide which orders should get extra customer support before a negative review is submitted. Today, 12.8% of orders end in a 1–2 star review; for late orders, it's 62.4%. Late orders have 17 times the odds of a bad review, which makes lateness the clearest signal for where support should step in first. 
+
+Method 
+
+We analyzed 95,824 delivered Olist orders (Sept 2016 – Aug 2018) with logistic regression examining the association between item count, freight cost, and 1-2 star reviews. 
+
+Result 
+
+Late orders have 17 times the odds of a 1–2 star review (95% CI: 16.4-18.4). 62.4% of late orders got one, vs. 9.3% of on-time orders. 
+
+Recommendation 
+
+This week, the VP approves the direction, and the Customer Experience lead runs the pilot. Take up to 100 recently delivered late orders with no review, have agents contact half to acknowledge the delay; compare the negative review rates. Estimated cost: 7 staff hours, including up to 50 contacts at 6 minutes each, plus 2 hours of setup and review. 
+
+Limits (what would change our mind):  
+
+If the contacted group’s negative-review rate isn’t lower than usual support’s, or if the model is less accurate on later orders it hasn’t seen. We’d also add product category and seller data. Lateness is only known after delivery, so this targets delivered orders; flagging orders at purchase would need purchase-time data such as customer state and product weight. 
 
 ## AI changes, keeps and corrections
 
