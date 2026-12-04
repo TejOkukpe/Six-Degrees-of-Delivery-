@@ -73,14 +73,10 @@ Reconsider the approach if the contacted group's negative-review rate is not low
 ## Edited version
 [your final wording]
 
-## What changed
-*** What we have currently, for review. ***
-Customer support should contact customers on late Olist orders before they review: late orders have 17 times the odds of a 1–2 star review
-Decision: Olist's VP of Customer Experience needs to decide which orders should get extra customer support before a negative review is submitted. Today, 12.8% of orders end in a 1–2-star review; for late orders, it's 62.4%. Late orders have 17 times the odds of a bad review, which makes lateness the clearest signal for where support should step in first.
-Method: We analyzed 95,824 delivered Olist orders (Sept 2016 – Aug 2018) with logistic regression, accounting for item count and freight cost.
-Result: Late orders have 17 times the odds of a 1–2-star review (95% CI: 16.4-18.4). 62.4% of late orders got one, vs. 9.3% of on-time orders.
-Recommendation: This week, the VP of Customer Experience runs a pilot. Take up to 100 recently delivered late orders with no review, have agents contact half to acknowledge the delay, and compare the negative review rates. Estimated cost: 7 staff hours.
-Limits (what would change our mind): If the contacted group’s negative-review rate isn’t lower than usual support’s, or if the model is less accurate on later orders it hasn’t seen. We’d also add product category and seller data. Lateness is only known after delivery, so this targets delivered orders; flagging orders at purchase would need purchase-time data such as customer state and product weight.
+## AI changes, keeps and corrections
 
+What changed: Formatting was changed to make the titles and descriptions stand out better. The method was adjusted to more clearly state the descriptors of the logistic regression model. Expanded the recommendation to fully describe the estimated cost. Expanded on the limitation direction with team input.
 
-[2–3 sentences: what you kept, cut, or corrected, and that every number was checked against the outputs]
+What was kept: Initial direction and wording used to generate the context for the AI prompt guided the individual component descriptions. Layout and format improved. All numbers generated were checked against output created by the team.
+
+What was corrected: Expanded information from our original draft to be more descriptive as seen in the AI prompt.
